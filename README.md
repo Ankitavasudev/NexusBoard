@@ -23,6 +23,16 @@
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Drawing a wave with the pen, circling it with an ellipse, adding an arrow, text and a rectangle" width="880" />
+</p>
+
+That is the real app running in Chrome, not a mockup: pen stroke, ellipse, arrow,
+text committed with `Enter`, violet rectangle, autosave. If the GIF is slow, open
+the [live demo](https://ankitavasudev.github.io/NexusBoard/) and draw.
+
 ## What it does
 
 Open the page and draw. No sign-up, no canvas service, no round-trip to a server — the drawing lives in `localStorage` and never leaves the device.

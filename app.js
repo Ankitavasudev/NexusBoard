@@ -630,6 +630,8 @@ $("muteBtn").addEventListener("click", () => {
   $("muteBtn").setAttribute("aria-pressed", String(!muted));
   toast(muted ? "Sound off" : "Sound on");
 });
+
+$("clear").addEventListener("click", () => {
   if (!shapes.length) return;
   if (!confirm(`Clear all ${shapes.length} shapes? This cannot be undone.`)) return;
   shapes = [];
