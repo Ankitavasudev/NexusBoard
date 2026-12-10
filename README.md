@@ -8,7 +8,7 @@
 
 <a href="https://ankitavasudev.github.io/NexusBoard/"><img src="https://img.shields.io/badge/%E2%96%B6%20LIVE%20DEMO-8B7DFF?style=for-the-badge&logoColor=white" alt="Live demo" /></a>
 &nbsp;
-<img src="https://img.shields.io/badge/tests-29%20passing-3FB950?style=for-the-badge" alt="Tests" />
+<img src="https://img.shields.io/badge/tests-33%20passing-3FB950?style=for-the-badge" alt="Tests" />
 &nbsp;
 <img src="https://img.shields.io/badge/dependencies-0-0D1117?style=for-the-badge" alt="Zero dependencies" />
 
